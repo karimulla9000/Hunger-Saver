@@ -1,0 +1,126 @@
+/*
+ * HUNGRY SAVER
+ * Standalone Frontend Stylesheet
+ *
+ * Purpose:
+ * Reference notes for frontend styling and design consistency.
+ * This stylesheet is intentionally not connected to the application.
+ */
+
+/* =========================================
+   1. COLOR PALETTE
+   ========================================= */
+
+/*
+   Primary Color: Green
+   Secondary Color: Orange
+   Background: Light Neutral
+   Text: Dark Gray
+   Success: Green
+   Warning: Amber
+   Error: Red
+*/
+
+/* =========================================
+   2. TYPOGRAPHY
+   ========================================= */
+
+/*
+   Heading Styles:
+   - Main page headings
+   - Section headings
+   - Card headings
+
+   Body Styles:
+   - Paragraph text
+   - Form labels
+   - Helper text
+   - Navigation labels
+*/
+
+/* =========================================
+   3. NAVIGATION
+   ========================================= */
+
+/*
+   Navigation reference:
+   - Desktop navigation layout
+   - Mobile navigation layout
+   - Navigation item spacing
+   - Active navigation indicators
+   - Menu interaction notes
+*/
+
+/* =========================================
+   4. DASHBOARD
+   ========================================= */
+
+/*
+   Dashboard reference:
+   - Summary cards
+   - Statistics section
+   - Dashboard content spacing
+   - Responsive grid layout
+*/
+
+/* =========================================
+   5. FORMS
+   ========================================= */
+
+/*
+   Form reference:
+   - Input field spacing
+   - Label alignment
+   - Validation message placement
+   - Submit button appearance
+   - Form section organization
+*/
+
+/* =========================================
+   6. BUTTONS
+   ========================================= */
+
+/*
+   Button reference:
+   - Primary buttons
+   - Secondary buttons
+   - Disabled states
+   - Hover states
+   - Focus states
+*/
+
+/* =========================================
+   7. RESPONSIVE DESIGN
+   ========================================= */
+
+/*
+   Responsive reference:
+   - Mobile screen layouts
+   - Tablet screen layouts
+   - Desktop screen layouts
+   - Flexible content containers
+   - Responsive spacing
+*/
+
+/* =========================================
+   8. ACCESSIBILITY
+   ========================================= */
+
+/*
+   Accessibility reference:
+   - Color contrast
+   - Visible focus indicators
+   - Readable font sizes
+   - Consistent interaction states
+*/
+
+/* =========================================
+   9. MAINTENANCE NOTES
+   ========================================= */
+
+/*
+   This file is a standalone design reference.
+   It is not imported by App.tsx or main.tsx.
+   No application styles are defined here.
+   Update these notes when documenting design conventions.
+*/
